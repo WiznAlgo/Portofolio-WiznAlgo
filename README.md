@@ -1,70 +1,39 @@
-# WiznAlgo Portfolio
+# WiznAlgo — Dark Systems Portfolio
 
-Personal portfolio website for **WiznAlgo** — an algorithmic trader and developer based in Kediri, East Java, Indonesia.
+Responsive portfolio website for WiznAlgo, built with Vite and vanilla JavaScript. The design uses the original WiznAlgo logo, a dark navy/cyan visual system, an orbital technology hero, and motion-led project storytelling.
 
-> Markets are driven by emotion. Code is driven by logic.
+## Features
 
-## Overview
+- Vanta.js NET hero background with CSS fallback and reduced-motion/mobile safeguards.
+- Orbiting technology/tool badges around the portrait.
+- Rough Notation highlights and a lightweight Lottie orbit animation.
+- Sticky navigation, mobile dropdown, EN/ID language switch, smooth scrolling, and reading progress.
+- Magnetic buttons, custom cursor on pointer devices, spotlight/tilt project cards, scroll reveal, project filters, case-study dialogs, and back-to-top.
+- Curated project archive with status labels and evidence-led case notes.
+- Original logo stored locally at `public/wiznalgo-logo.png`.
 
-This portfolio presents WiznAlgo's work across algorithmic trading, TradingView indicators, bot automation, financial analysis, and modern web development. The interface uses a dark futuristic style, smooth motion, and a project-focused layout to build technical credibility.
+## Run locally
 
-## Highlights
+```bash
+npm install
+npm run dev
+```
 
-- Algorithmic trading and automation profile
-- Mobile-friendly portfolio interface
-- Project showcase for web apps, TradingView indicators, and bot architecture
-- Skills section for Python, MQL4/MQL5, TypeScript, JavaScript, React, C++, and Bash
-- Contact section with WhatsApp, Gmail, GitHub, TradingView, and indicator service links
+## Build
 
-## Featured Projects
+```bash
+npm run build
+npm run preview
+```
 
-### Wiznify
-A web app project used to explore modern interface design, API integration, and interactive digital experiences.
+Vite outputs the production site to `dist/`, suitable for Vercel.
 
-### Snack Fibonacci
-A responsive landing page for a snack brand, focused on product presentation, storytelling, and WhatsApp-based call to action.
+## Project archive policy
 
-### JavaScript Bot Automation
-A private bot automation build with most of its logic written in JavaScript for chat flow, response handling, and task automation.
+The portfolio focuses on projects with a clear repository trail or owner-confirmed scope. CEIR Prime is presented as one active business case; earlier AirBot-era iterations are not separate projects. Winatra AI and the discontinued Raden Unlock project are excluded. Experimental projects and prototypes are labelled honestly; no unverified performance metrics, client testimonials, or production claims are added.
 
-### AirBot Blueprint
-A WhatsApp bot architecture concept for barcode/OCR processing, IMEI filtering, saldo management, admin flow, and activity logging.
+The project dossiers in `PROJECT-CASE-NOTES.md` are editorial summaries based on available repository documentation and project-owner context, not formal technical specifications or independent audits.
 
-### Swing Breakout V2.0
-A custom TradingView indicator by WiznAlgo for swing structure, breakout confirmation, and cleaner technical analysis.
+## Motion libraries
 
-### XAUUSD Scalping Bot
-An ongoing experiment around rule-based scalping, backtesting workflow, automation bridge, and risk management.
-
-## Tech Stack
-
-- React
-- Vite
-- Tailwind CSS
-- Framer Motion
-- Lucide React
-
-## Focus Areas
-
-- Algorithmic trading systems
-- Trading bot development
-- TradingView indicator research
-- Financial analysis automation
-- Modern landing page and portfolio development
-
-## Links
-
-- GitHub: [github.com/WiznAlgo](https://github.com/WiznAlgo)
-- TradingView Indicator: [Swing Breakout V2.0](https://www.tradingview.com/script/kiyXAEYU-Swing-Breakout-V2-0/)
-- Indicator Service: [lynk.id/mazalgo](https://lynk.id/mazalgo)
-- Email: wisnutugas123@gmail.com
-
-## Author
-
-**WiznAlgo**  
-Algorithmic Trader & Developer  
-Kediri, East Java, Indonesia
-
----
-
-Crafting order out of chaos.
+Three.js + Vanta.js, Rough Notation, and Lottie Web are loaded from public CDNs. The page remains usable with CSS/SVG fallbacks if these libraries fail to load. Vanta is disabled on small/touch screens and when reduced motion is requested.
